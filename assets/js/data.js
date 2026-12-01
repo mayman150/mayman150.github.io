@@ -78,6 +78,7 @@ const PAPERS = [
     venue: "Preprint on arXiv:2610.07881",
     status: "Under review",
     scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5OnlOKMAAAAJ&citation_for_view=5OnlOKMAAAAJ:2osOgNQ5qMEC",
+    cites: 0,
     abs: "Agents learn a model of their own reward, apply it to peers' observed transitions, and feed those self-referenced assessments into standard social preferences, producing cooperation, and often more equitable returns, without any access to others' reward signals.",
     url: "https://arxiv.org/abs/2610.07881"
   },
@@ -89,7 +90,7 @@ const PAPERS = [
     venue: "Reinforcement Learning Conference · Reinforcement Learning Journal · arXiv:2505.18347",
     status: "Published",
     scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5OnlOKMAAAAJ&citation_for_view=5OnlOKMAAAAJ:9yKSN-GCB0IC",
-    cites: 3,
+    cites: 5,
     abs: "A continual RL research platform built on Agar.io: non-episodic, high-dimensional, partially observable, with continuous actions and dynamics that keep evolving. Benchmarks DQN, PPO, and SAC, plus three continual-learning methods that barely improve on them, which suggests the challenge reaches beyond the stability-plasticity dilemma.",
     url: "https://arxiv.org/abs/2505.18347"
   },
@@ -101,7 +102,7 @@ const PAPERS = [
     venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence",
     status: "Published",
     scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5OnlOKMAAAAJ&citation_for_view=5OnlOKMAAAAJ:u-x6o8ySG0sC",
-    cites: 33,
+    cites: 36,
     abs: "A large-scale 3D vision dataset for compositional recognition of objects together with their parts and the materials those parts are made of.",
     url: "https://arxiv.org/abs/2310.18511"
   },
@@ -113,7 +114,7 @@ const PAPERS = [
     venue: "International Conference on Learning Representations",
     status: "Published",
     scholar: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5OnlOKMAAAAJ&citation_for_view=5OnlOKMAAAAJ:u5HHmVD_uO8C",
-    cites: 27,
+    cites: 29,
     abs: "Recasting 3D visual grounding as an interpretable chain of steps, anchors first and then the target, which substantially improves data efficiency over predicting the referent directly.",
     url: "https://openreview.net/forum?id=ORUiqcLpV6"
   }
