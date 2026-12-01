@@ -11,8 +11,8 @@ assets/js/data.js      ← all content lives here
 assets/js/main.js      rendering, nav, scroll reveals
 assets/cv/cv.tex       CV source
 assets/cv/*.pdf        built CV, linked from the site
-scripts/update_scholar.py  pulls citation counts from Google Scholar
-.github/workflows/scholar.yml  runs it daily, rebuilds the CV, commits if changed
+scripts/update_scholar.py  refresh citation counts from Google Scholar (run locally,
+                       then rebuild the CV; Scholar blocks GitHub Actions)
 ```
 
 ## Editing content
